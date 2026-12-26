@@ -1,0 +1,12 @@
+# Private Wi-Fi credentials — NEVER commit!
+secrets.h
+
+# Raw artbook assets & build files
+assets_src/
+expressions_jpg/
+build/
+*.bin
+*.elf
+*.map
+.DS_Store
+Thumbs.db
