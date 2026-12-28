@@ -25,6 +25,18 @@ Everything needed to compile and upload is packaged inside the **`v1.0.0` Releas
 
 ---
 
+## How the UI Looks
+
+<p align="center">
+  <img src="ui_preview.png" alt="FemmeSoule TAMAGOTCHI Portrait 240×320 UI Preview" width="320" />
+</p>
+
+<p align="center">
+  <sub>Portrait <code>240×320</code> Home Screen — top status bar &amp; giant <code>SET / MENU</code> tab, animated stage, Game Boy-style dialogue box, neon <code>MOOD / TIPSY / ENGY</code> bars, and touch-first <code>SHOT / H2O / GAME / NAP</code> buttons (plus optional 4 physical buttons).</sub>
+</p>
+
+---
+
 ## Highlights (v1.0.0)
 
 - **Full-Screen `240×320` Power-On Boot Intro (`boot_intro.h`):** plays an `8.6 s` `@ 30 FPS` Portrait intro (`168` unique / `258` timeline frames, logo baked in) right after the calibration check using a temporary PSRAM single-blit buffer (`0 B` idle RAM cost!). Tap screen or press `BOOT` after `0.4 s` to skip; replay anytime via Serial `intro`.
