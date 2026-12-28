@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6fae242c-c1d9-4a07-9a6e-08045fa67efb" alt="Femme Soule ESP32 Wi-Fi Tamagotchi v1.0.0 — Drunken Goddess Reflux" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2c24ea09-3f4a-41ed-9dbe-d77b668d43fc" alt="Femme Soule ESP32 Wi-Fi Tamagotchi v1.0.0 — Drunken Goddess Reflux" width="100%" />
 </p>
 
 <h1 align="center">Femme Soule — ESP32 Wi-Fi Tamagotchi (v1.0.0)</h1>
@@ -28,7 +28,7 @@ Everything needed to compile and upload is packaged inside the **`v1.0.0` Releas
 ## How the UI Looks
 
 <p align="center">
-  <img src="ui_preview.png" alt="FemmeSoule TAMAGOTCHI Portrait 240×320 UI Preview" width="320" />
+  <img src="https://github.com/user-attachments/assets/2aca141d-0d61-4ce6-acfb-441ad6936a73" alt="FemmeSoule TAMAGOTCHI Portrait 240×320 UI Preview" width="320" />
 </p>
 
 <p align="center">
